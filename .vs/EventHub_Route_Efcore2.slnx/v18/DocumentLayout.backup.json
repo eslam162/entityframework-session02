@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\my_projects\\test_zone\\EventHub_Route_Efcore2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5524CB60-8915-443A-B58A-02934A80E198}|EventHub_Route_Efcore2\\EventHub_Route_Efcore2.csproj|d:\\my_projects\\test_zone\\eventhub_route_efcore2\\eventhub_route_efcore2\\contexts\\eventhubcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5524CB60-8915-443A-B58A-02934A80E198}|EventHub_Route_Efcore2\\EventHub_Route_Efcore2.csproj|solutionrelative:eventhub_route_efcore2\\contexts\\eventhubcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventHubContext.cs",
+              "DocumentMoniker": "D:\\my_projects\\test_zone\\EventHub_Route_Efcore2\\EventHub_Route_Efcore2\\Contexts\\EventHubContext.cs",
+              "RelativeDocumentMoniker": "EventHub_Route_Efcore2\\Contexts\\EventHubContext.cs",
+              "ToolTip": "D:\\my_projects\\test_zone\\EventHub_Route_Efcore2\\EventHub_Route_Efcore2\\Contexts\\EventHubContext.cs",
+              "RelativeToolTip": "EventHub_Route_Efcore2\\Contexts\\EventHubContext.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwCgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T20:07:42.768Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
